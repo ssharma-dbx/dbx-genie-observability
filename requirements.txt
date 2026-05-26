@@ -1,0 +1,4 @@
+# The notebook %pip-installs the latest databricks-sdk in Cell 0,
+# so these are only needed if running outside the notebook.
+databricks-sdk>=0.30.0
+plotly>=5.0
